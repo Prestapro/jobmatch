@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="SVG" clip-path="url(#clip0_0_121)">
+<g id="SVG_2">
+</g>
+<mask id="mask0_0_121" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="19" height="19">
+<rect id="SVG_3" width="18.1875" height="18.1875" fill="var(--fill-0, white)"/>
+</mask>
+<g mask="url(#mask0_0_121)">
+<path id="h37" d="M9.09375 2.37468C6.26971 2.37468 3.97852 4.35777 3.97852 6.80022C3.97852 9.6106 7.38867 14.0642 8.64084 15.6025C8.7527 15.7423 8.90367 15.8122 9.09375 15.8122C9.28383 15.8122 9.4348 15.7423 9.54666 15.6025C10.7988 14.0649 14.209 9.61286 14.209 6.80022C14.209 4.35777 11.9178 2.37468 9.09375 2.37468Z" stroke="var(--stroke-0, #9CA3AF)" stroke-width="1.13672" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="h38" cx="9.09375" cy="7.02634" rx="1.70508" ry="1.55056" stroke="var(--stroke-0, #9CA3AF)" stroke-width="1.13672"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_121">
+<rect width="18.1875" height="18.1875" fill="white"/>
+</clipPath>
+</defs>
+</svg>

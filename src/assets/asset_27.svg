@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="SVG" clip-path="url(#clip0_0_20)">
+<g id="SVG_2">
+</g>
+<mask id="mask0_0_20" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+<rect id="SVG_3" width="20" height="20" fill="var(--fill-0, white)"/>
+</mask>
+<g mask="url(#mask0_0_20)">
+<path id="h203" d="M18.6992 3.85156L16.0586 16.3047C15.8594 17.1836 15.3398 17.4023 14.6016 16.9883L10.5781 14.0234L8.63672 15.8906C8.42188 16.1055 8.24219 16.2852 7.82813 16.2852L8.11719 12.1875L15.5742 5.44922C15.8984 5.16016 15.5039 5 15.0703 5.28906L5.85156 11.0938L1.88281 9.85156C1.01953 9.58203 1.00391 8.98828 2.0625 8.57422L17.5859 2.59375C18.3047 2.32422 18.9336 2.75391 18.6992 3.85156Z" fill="var(--fill-0, #9CA3AF)"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_20">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>
