@@ -13,6 +13,12 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 ## Expanding the ESLint configuration
 
+## Figma Design
+
+[Mobile Version Figma Link](https://www.figma.com/design/luKEFataq56MZ6RNDvKwtD/Untitled?node-id=1-1307&t=wjzkWqYwfrwRtD9m-4)
+
+[Desktop Version Figma Link](https://www.figma.com/design/luKEFataq56MZ6RNDvKwtD/Untitled?node-id=1-91&t=wjzkWqYwfrwRtD9m-4)
+
 If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
 ```js
